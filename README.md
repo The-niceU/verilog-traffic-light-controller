@@ -28,19 +28,7 @@ This repository is a public-facing reconstruction of a 2024 Verilog HDL course p
 It keeps the original controller interface and the observed traffic-light behavior from the report, while presenting the work in a cleaner, more reusable, and more portfolio-friendly form.
 
 这个仓库是对 2024 年 Verilog HDL 课程作业的公开展示版重构。  
-它保留了原实验中的接口设计与交通灯行为逻辑，同时用更规范的工程结构、文档组织和展示方式重新整理，适合发布到 GitHub 作为项目作品。
-
-## Recommended Repository Name
-
-`verilog-traffic-light-controller`
-
-If you want a slightly more board-specific alternative, `basys3-traffic-light-controller` also works well.
-
-## Project Preview
-
-<p align="center">
-  <img src="./docs/assets/state-diagram-2.png" alt="State diagram" width="560">
-</p>
+我保留了原实验中的接口设计与交通灯行为逻辑，同时用更规范的工程结构、文档组织和展示方式重新整理。
 
 ## Highlights
 
@@ -200,7 +188,7 @@ Expected demo behavior:
 
 ## Attribution
 
-Reconstructed and curated for GitHub presentation by **Wei Yi / 魏沂**.
+Reconstructed and curated for GitHub presentation by **Wei Yi**.
 
 ## Verification Status
 
